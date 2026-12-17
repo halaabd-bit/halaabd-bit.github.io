@@ -2,141 +2,142 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hala Abdullah | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hala Abdullah | Computer Networks &amp; IT Infrastructure Engineer</title>
+  <meta name="description" content="Portfolio of Hala Abdullah: networking, Windows Server, security and IT operations.">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-  <!-- Animated background -->
-  <div class="bg-animation">
-    <span></span><span></span><span></span><span></span><span></span>
-  </div>
-
-  <!-- Navbar -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-container">
-      <a href="#home" class="logo">HA<span>.</span></a>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#labs">Labs</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <!-- Hero -->
-  <header id="home" class="hero">
-    <div class="hero-content">
-      <div class="hero-text">
-        <p class="greeting">HELLO, I'M</p>
-        <h1>Hala <span class="gradient-text">Abdullah</span></h1>
-        <p class="typed-text">
-          <span id="typed"></span><span class="cursor">|</span>
-        </p>
-        <div class="hero-buttons">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="https://github.com/halaabd-bit" target="_blank" class="btn btn-outline">GitHub</a>
-        </div>
-      </div>
-      <div class="hero-visual">
-        <div class="glow-circle"></div>
-        <div class="avatar">HA</div>
-        <div class="orbit"></div>
-      </div>
+  <header class="nav">
+    <div class="wrap nav-row">
+      <a class="brand" href="#home">Hala Abdullah</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#labs">Labs</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
   </header>
 
-  <!-- About -->
-  <section id="about" class="section reveal">
-    <div class="container">
-      <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
-      <div class="about-card">
-        <p>I am a Computer Networks and IT Infrastructure student with hands-on experience in networking, Windows Server administration, firewalls, and backup and recovery. I am passionate about building reliable, secure, and scalable IT environments.</p>
-        <div class="stats">
-          <div class="stat"><h3 data-count="5">0</h3><p>Practical Labs</p></div>
-          <div class="stat"><h3 data-count="4">0</h3><p>Training Programs</p></div>
-          <div class="stat"><h3 data-count="2">0</h3><p>Major Projects</p></div>
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="wrap">
+        <h1>Hala Abdullah</h1>
+        <p class="role">Computer Networks &amp; IT Infrastructure Engineer</p>
+        <p class="lead">I work with networks, Windows Server and security tools, and I’m looking to support and run reliable IT infrastructure.</p>
+        <div class="actions">
+          <a class="btn solid" href="#projects">View Projects</a>
+          <a class="btn" href="#contact">Contact Me</a>
+          <a class="btn" href="assets/documents/Hala-Abdullah-CV.pdf" download>Download CV</a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Skills -->
-  <section id="skills" class="section alt reveal">
-    <div class="container">
-      <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
-      <div class="skills-grid">
-        <div class="skill-card"><div class="skill-icon">🌐</div><h3>Networking</h3><p>VLANs, Inter-VLAN Routing, Static Routing, ACLs</p></div>
-        <div class="skill-card"><div class="skill-icon">🖥️</div><h3>Windows Server</h3><p>Active Directory, Group Policy, FSMO Roles</p></div>
-        <div class="skill-card"><div class="skill-icon">🛡️</div><h3>Firewalls</h3><p>Sophos XG, Security Policies, Zones</p></div>
-        <div class="skill-card"><div class="skill-icon">💾</div><h3>Backup & Recovery</h3><p>Acronis Cyber Protect, Cloud Backup</p></div>
-        <div class="skill-card"><div class="skill-icon">🔧</div><h3>Troubleshooting</h3><p>DNS, DHCP, Connectivity Issues</p></div>
-        <div class="skill-card"><div class="skill-icon">☁️</div><h3>IT Operations</h3><p>Monitoring, Protection Plans, EDR</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects -->
-  <section id="projects" class="section reveal">
-    <div class="container">
-      <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
-      <div class="projects-grid">
-        <div class="project-card">
-          <div class="project-tag">Graduation Project</div>
-          <h3>AI Jordanian Financial SOC</h3>
-          <p>Security Operations Center powered by AI for financial institutions in Jordan.</p>
-        </div>
-        <div class="project-card">
-          <div class="project-tag">Practical Project</div>
-          <h3>AI-Driven IT Operations</h3>
-          <p>Automating and improving IT infrastructure operations using AI techniques.</p>
+    <section id="about">
+      <div class="wrap split">
+        <h2>About me</h2>
+        <div>
+          <p>I hold a Bachelor’s degree in Computer Networks from Al-Balqa Applied University. My interests are network support, system administration and IT operations, with a focus on troubleshooting and keeping systems secure and available.</p>
+          <p>I’m targeting roles as a Network Support Engineer, IT Support Engineer, System Administrator, IT Infrastructure Engineer or IT Operations Engineer.</p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Labs -->
-  <section id="labs" class="section alt reveal">
-    <div class="container">
-      <h2 class="section-title">Practical <span class="gradient-text">Labs</span></h2>
-      <p class="section-desc">All my hands-on networking, Windows Server, firewall, and backup labs are documented in one repository.</p>
-      <a href="https://github.com/halaabd-bit/IT-Networking" target="_blank" class="btn btn-primary btn-large">View IT-Networking Labs →</a>
-    </div>
-  </section>
-
-  <!-- Experience -->
-  <section id="experience" class="section reveal">
-    <div class="container">
-      <h2 class="section-title">Experience & <span class="gradient-text">Training</span></h2>
-      <div class="timeline">
-        <div class="timeline-item"><h3>Al-Awael</h3><p>Training experience</p></div>
-        <div class="timeline-item"><h3>Green Circle Cybersecurity</h3><p>Cybersecurity training</p></div>
-        <div class="timeline-item"><h3>ITON</h3><p>IT training program</p></div>
-        <div class="timeline-item"><h3>Little Thinking Minds</h3><p>Training experience</p></div>
+    <section id="skills" class="shade">
+      <div class="wrap">
+        <h2>Technical skills</h2>
+        <dl class="skills">
+          <div><dt>Networking</dt><dd>TCP/IP, VLANs, ACLs, Static Routing, DHCP</dd></div>
+          <div><dt>Networking labs</dt><dd>Cisco Packet Tracer, PNETLab</dd></div>
+          <div><dt>Windows Server</dt><dd>Active Directory, DNS, DHCP, Group Policy, File Sharing, FSMO</dd></div>
+          <div><dt>Security</dt><dd>Wazuh, Nmap, Nessus, Wireshark, Sophos, FortiGate</dd></div>
+          <div><dt>IT operations</dt><dd>Troubleshooting, System Administration, Backup and Recovery</dd></div>
+        </dl>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contact -->
-  <section id="contact" class="section alt reveal">
-    <div class="container">
-      <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
-      <div class="contact-buttons">
-        <a href="https://github.com/halaabd-bit" target="_blank" class="contact-card"><span class="contact-icon">💻</span><span>GitHub</span></a>
-        <a href="#" target="_blank" class="contact-card"><span class="contact-icon">💼</span><span>LinkedIn</span></a>
-        <a href="mailto:your-email@example.com" class="contact-card"><span class="contact-icon">✉️</span><span>Email</span></a>
+    <section id="projects">
+      <div class="wrap">
+        <h2>Featured projects</h2>
+        <div class="grid">
+          <article class="card reveal">
+            <h3>AI Jordanian Financial SOC</h3>
+            <p>Academic project: a centralized SOC lab monitoring two bank endpoints and an employee workstation with Wazuh, AI-assisted alert analysis, Telegram notifications and MITRE ATT&amp;CK mapping.</p>
+            <a href="https://github.com/halaabd-bit/ai-jordanian-financial-soc" target="_blank" rel="noopener">View on GitHub</a>
+          </article>
+          <article class="card reveal">
+            <h3>AI-Driven IT Operations</h3>
+            <p class="todo">[Add 1–2 sentences: what it does, the tools used and your role.]</p>
+            <a href="https://github.com/halaabd-bit/AI-Driven-IT-Operations" target="_blank" rel="noopener">View on GitHub</a>
+          </article>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <section id="labs" class="shade">
+      <div class="wrap">
+        <h2>Practical labs</h2>
+        <p>Hands-on networking and Windows Server tasks.</p>
+        <ul class="tags">
+          <li>Networking labs</li><li>Windows Server tasks</li><li>Active Directory</li>
+          <li>DNS</li><li>DHCP</li><li>ACL</li><li>Static Routing</li><li>Firewall</li>
+          <li>Backup &amp; Recovery</li>
+        </ul>
+        <a class="btn solid" href="https://github.com/halaabd-bit/IT-Networking" target="_blank" rel="noopener">Browse the lab repository</a>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap split">
+        <h2>Experience &amp; training</h2>
+        <ul class="timeline">
+          <li><h3>ITON Technical Training</h3><p>October–December 2026</p><p class="todo">[Confirm topics covered]</p></li>
+          <li><h3>Little Thinking Minds</h3><p>Customer Support and Onboarding Specialist (Contract), August–October 2026</p><p class="todo">[Add confirmed responsibilities]</p></li>
+          <li><h3>Al-Awael Specialized Technical Services</h3><p class="todo">[Confirm role or course title and dates]</p></li>
+          <li><h3>Green Circle Cybersecurity</h3><p class="todo">[Confirm role or course title and dates]</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education" class="shade">
+      <div class="wrap split">
+        <h2>Education &amp; certifications</h2>
+        <div>
+          <h3>Bachelor’s degree in Computer Networks</h3>
+          <p>Al-Balqa Applied University, 2026</p>
+          <h3>HCIA-Datacom</h3>
+          <p>In progress</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p>I’m open to network, systems and IT support opportunities.</p>
+        <div class="actions">
+          <!-- Replace with your real email address (both places) -->
+          <a class="btn solid" href="mailto:your.email@example.com">your.email@example.com</a>
+          <a class="btn" href="https://linkedin.com/in/hala-abdullah-79bba923a" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/halaabd-bit" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    <p>© 2026 Hala Abdullah. Built with ❤️ and GitHub Pages.</p>
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Hala Abdullah</p>
+      <a href="#home">Back to top</a>
+    </div>
   </footer>
-
-  <script src="script.js"></script>
+  <script src="js/script.js"></script>
 </body>
 </html>
